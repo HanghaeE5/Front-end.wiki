@@ -8,4 +8,5 @@
 <br/><br/>
 
 😎결론 : 다른 페이지 처럼 팝업이 1개만 떠서 뒷 배경이 불투명하게 보였다.<br/><br/>
-<img src = "https://user-images.githubusercontent.com/105165279/182997380-7b05a3c9-950b-42c5-80a5-41618ac3c14f.png" width="800px">
+<img src = "https://user-images.githubusercontent.com/105165279/187083640-7be1d905-cb1f-4ebb-8019-20b66f0e2c4d.png" width="800px">
+<br/>
